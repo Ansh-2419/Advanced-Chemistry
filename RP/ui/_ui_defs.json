@@ -2,7 +2,6 @@
     "ui_defs": [
         "ui/how_to_play_screen.json",
         "ui/ac_core.json",
-
         "ui/multi/fluid_storage_monitor.json",
         "ui/multi/fuel_burner.json",
         "ui/multi/refinery.json",
@@ -10,17 +9,15 @@
         "ui/multi/nuclear_reactor.json",
         "ui/multi/stellar_energy_reactor.json",
         "ui/multi/fusion_reactor.json",
-
-        "ui/tier_1/chemical_reactor.json",
-        "ui/tier_1/fermenter.json",
-        "ui/tier_1/fuel_mixer.json",
-        "ui/tier_1/polymerizer.json",
-        "ui/tier_1/separator.json",
-
-        "ui/ind/industrial_crusher.json",
-        "ui/ind/relic_synthesizer.json",
-        "ui/ind/alloy_forge.json",
-
+        "ui/machine/tier_1/chemical_reactor.json",
+        "ui/machine/tier_1/fermenter.json",
+        "ui/machine/tier_1/fuel_mixer.json",
+        "ui/machine/tier_1/polymerizer.json",
+        "ui/machine/tier_1/separator.json",
+        "ui/machine/ind/industrial_crusher.json",
+        "ui/machine/ind/relic_synthesizer.json",
+        "ui/machine/ind/alloy_forge.json",
+        "ui/recipes/recipe_core.json",
         "ui/recipes/chemical_reactor_recipes.json",
         "ui/recipes/fermenter_recipes.json",
         "ui/recipes/fuel_mixer_recipes.json",

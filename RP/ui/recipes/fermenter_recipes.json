@@ -1,11 +1,13 @@
 {
   "namespace": "uc",
-
   "fermenter_recipes_panel": {
     "type": "collection_panel",
     "anchor_from": "center",
     "anchor_to": "center",
-    "size": [ 162, 72 ],
+    "size": [
+      162,
+      72
+    ],
     "collection_name": "container_items",
     "$item_collection_name": "container_items",
     "bindings": [
@@ -18,11 +20,13 @@
       }
     ],
     "controls": [
-
       {
         "fermenter_0_preview": {
           "type": "collection_panel",
-          "size": [ 162, 72 ],
+          "size": [
+            162,
+            72
+          ],
           "collection_name": "container_items",
           "$item_collection_name": "container_items",
           "bindings": [
@@ -38,8 +42,14 @@
             {
               "slot_1@uc.recipe_slot_overlay": {
                 "collection_index": 3,
-                "$slot_offset": [ -26, -5 ],
-                "$slot_red_size": [ 16, 16 ],
+                "$slot_offset": [
+                  -26,
+                  -5
+                ],
+                "$slot_red_size": [
+                  16,
+                  16
+                ],
                 "$slot_item_texture": "textures/items/seeds_wheat",
                 "$has_slot_hover": false,
                 "$has_slot_count": false
@@ -49,7 +59,10 @@
               "fluid_out@uc.fluid_recipe_ingredient": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 121, 49 ],
+                "offset": [
+                  121,
+                  49
+                ],
                 "$recipe_icon": "textures/entity/fluids/plant_oil",
                 "$toggle_control_name": "fermenter_0_fluid_out",
                 "$toggle_name": "fermenter_0_fluid_out",
@@ -59,11 +72,13 @@
           ]
         }
       },
-
       {
         "fermenter_1_preview": {
           "type": "collection_panel",
-          "size": [ 162, 72 ],
+          "size": [
+            162,
+            72
+          ],
           "collection_name": "container_items",
           "$item_collection_name": "container_items",
           "bindings": [
@@ -79,8 +94,14 @@
             {
               "slot_1@uc.recipe_slot_overlay": {
                 "collection_index": 3,
-                "$slot_offset": [ -26, -5 ],
-                "$slot_red_size": [ 16, 16 ],
+                "$slot_offset": [
+                  -26,
+                  -5
+                ],
+                "$slot_red_size": [
+                  16,
+                  16
+                ],
                 "$slot_item_texture": "textures/items/seeds_beetroot",
                 "$has_slot_hover": false,
                 "$has_slot_count": false
@@ -90,7 +111,10 @@
               "fluid_out@uc.fluid_recipe_ingredient": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 121, 49 ],
+                "offset": [
+                  121,
+                  49
+                ],
                 "$recipe_icon": "textures/entity/fluids/plant_oil",
                 "$toggle_control_name": "fermenter_1_fluid_out",
                 "$toggle_name": "fermenter_1_fluid_out",
@@ -100,11 +124,13 @@
           ]
         }
       },
-
       {
         "fermenter_2_preview": {
           "type": "collection_panel",
-          "size": [ 162, 72 ],
+          "size": [
+            162,
+            72
+          ],
           "collection_name": "container_items",
           "$item_collection_name": "container_items",
           "bindings": [
@@ -120,8 +146,14 @@
             {
               "slot_1@uc.recipe_slot_overlay": {
                 "collection_index": 3,
-                "$slot_offset": [ -26, -5 ],
-                "$slot_red_size": [ 16, 16 ],
+                "$slot_offset": [
+                  -26,
+                  -5
+                ],
+                "$slot_red_size": [
+                  16,
+                  16
+                ],
                 "$slot_item_texture": "textures/items/seeds_melon",
                 "$has_slot_hover": false,
                 "$has_slot_count": false
@@ -131,7 +163,10 @@
               "fluid_out@uc.fluid_recipe_ingredient": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 121, 49 ],
+                "offset": [
+                  121,
+                  49
+                ],
                 "$recipe_icon": "textures/entity/fluids/plant_oil",
                 "$toggle_control_name": "fermenter_2_fluid_out",
                 "$toggle_name": "fermenter_2_fluid_out",
@@ -141,11 +176,13 @@
           ]
         }
       },
-
       {
         "fermenter_3_preview": {
           "type": "collection_panel",
-          "size": [ 162, 72 ],
+          "size": [
+            162,
+            72
+          ],
           "collection_name": "container_items",
           "$item_collection_name": "container_items",
           "bindings": [
@@ -161,8 +198,14 @@
             {
               "slot_1@uc.recipe_slot_overlay": {
                 "collection_index": 3,
-                "$slot_offset": [ -26, -5 ],
-                "$slot_red_size": [ 16, 16 ],
+                "$slot_offset": [
+                  -26,
+                  -5
+                ],
+                "$slot_red_size": [
+                  16,
+                  16
+                ],
                 "$slot_item_texture": "textures/items/seeds_pumpkin",
                 "$has_slot_hover": false,
                 "$has_slot_count": false
@@ -172,7 +215,10 @@
               "fluid_out@uc.fluid_recipe_ingredient": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 121, 49 ],
+                "offset": [
+                  121,
+                  49
+                ],
                 "$recipe_icon": "textures/entity/fluids/plant_oil",
                 "$toggle_control_name": "fermenter_3_fluid_out",
                 "$toggle_name": "fermenter_3_fluid_out",
@@ -182,11 +228,13 @@
           ]
         }
       },
-
       {
         "fermenter_4_preview": {
           "type": "collection_panel",
-          "size": [ 162, 72 ],
+          "size": [
+            162,
+            72
+          ],
           "collection_name": "container_items",
           "$item_collection_name": "container_items",
           "bindings": [
@@ -202,8 +250,14 @@
             {
               "slot_1@uc.recipe_slot_overlay": {
                 "collection_index": 3,
-                "$slot_offset": [ -26, -5 ],
-                "$slot_red_size": [ 16, 16 ],
+                "$slot_offset": [
+                  -26,
+                  -5
+                ],
+                "$slot_red_size": [
+                  16,
+                  16
+                ],
                 "$slot_item_texture": "textures/items/reeds",
                 "$has_slot_hover": false,
                 "$has_slot_count": false
@@ -213,7 +267,10 @@
               "fluid_out@uc.fluid_recipe_ingredient": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 121, 49 ],
+                "offset": [
+                  121,
+                  49
+                ],
                 "$recipe_icon": "textures/entity/fluids/ethanol",
                 "$toggle_control_name": "fermenter_4_fluid_out",
                 "$toggle_name": "fermenter_4_fluid_out",
@@ -223,11 +280,13 @@
           ]
         }
       },
-
       {
         "fermenter_5_preview": {
           "type": "collection_panel",
-          "size": [ 162, 72 ],
+          "size": [
+            162,
+            72
+          ],
           "collection_name": "container_items",
           "$item_collection_name": "container_items",
           "bindings": [
@@ -243,8 +302,14 @@
             {
               "slot_1@uc.recipe_slot_overlay": {
                 "collection_index": 3,
-                "$slot_offset": [ -26, -5 ],
-                "$slot_red_size": [ 16, 16 ],
+                "$slot_offset": [
+                  -26,
+                  -5
+                ],
+                "$slot_red_size": [
+                  16,
+                  16
+                ],
                 "$slot_item_texture": "textures/items/misc/lavaball",
                 "$has_slot_hover": false,
                 "$has_slot_count": false
@@ -254,7 +319,10 @@
               "fluid_out@uc.fluid_recipe_ingredient": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 121, 49 ],
+                "offset": [
+                  121,
+                  49
+                ],
                 "$recipe_icon": "textures/static/images/lava_still_flipbook",
                 "$toggle_control_name": "fermenter_5_fluid_out",
                 "$toggle_name": "fermenter_5_fluid_out",
@@ -264,11 +332,13 @@
           ]
         }
       },
-
       {
         "fermenter_6_preview": {
           "type": "collection_panel",
-          "size": [ 162, 72 ],
+          "size": [
+            162,
+            72
+          ],
           "collection_name": "container_items",
           "$item_collection_name": "container_items",
           "bindings": [
@@ -284,8 +354,14 @@
             {
               "slot_1@uc.recipe_slot_overlay": {
                 "collection_index": 3,
-                "$slot_offset": [ -26, -5 ],
-                "$slot_red_size": [ 16, 16 ],
+                "$slot_offset": [
+                  -26,
+                  -5
+                ],
+                "$slot_red_size": [
+                  16,
+                  16
+                ],
                 "$slot_item_texture": "textures/items/misc/waterball",
                 "$has_slot_hover": false,
                 "$has_slot_count": false
@@ -295,7 +371,10 @@
               "fluid_out@uc.fluid_recipe_ingredient": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 121, 49 ],
+                "offset": [
+                  121,
+                  49
+                ],
                 "$recipe_icon": "textures/static/images/water",
                 "$toggle_control_name": "fermenter_6_fluid_out",
                 "$toggle_name": "fermenter_6_fluid_out",
@@ -305,11 +384,13 @@
           ]
         }
       },
-
       {
         "fermenter_7_preview": {
           "type": "collection_panel",
-          "size": [ 162, 72 ],
+          "size": [
+            162,
+            72
+          ],
           "collection_name": "container_items",
           "$item_collection_name": "container_items",
           "bindings": [
@@ -325,8 +406,14 @@
             {
               "slot_1@uc.recipe_slot_overlay": {
                 "collection_index": 3,
-                "$slot_offset": [ -26, -5 ],
-                "$slot_red_size": [ 16, 16 ],
+                "$slot_offset": [
+                  -26,
+                  -5
+                ],
+                "$slot_red_size": [
+                  16,
+                  16
+                ],
                 "$slot_item_texture": "textures/items/ingot/thorium_chunk",
                 "$has_slot_hover": false,
                 "$has_slot_count": false
@@ -336,7 +423,10 @@
               "fluid_out@uc.fluid_recipe_ingredient": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 121, 49 ],
+                "offset": [
+                  121,
+                  49
+                ],
                 "$recipe_icon": "textures/entity/fluids/liquified_thorium",
                 "$toggle_control_name": "fermenter_7_fluid_out",
                 "$toggle_name": "fermenter_7_fluid_out",
@@ -346,11 +436,13 @@
           ]
         }
       },
-
       {
         "fermenter_8_preview": {
           "type": "collection_panel",
-          "size": [ 162, 72 ],
+          "size": [
+            162,
+            72
+          ],
           "collection_name": "container_items",
           "$item_collection_name": "container_items",
           "bindings": [
@@ -366,8 +458,14 @@
             {
               "slot_1@uc.recipe_slot_overlay": {
                 "collection_index": 3,
-                "$slot_offset": [ -26, -5 ],
-                "$slot_red_size": [ 16, 16 ],
+                "$slot_offset": [
+                  -26,
+                  -5
+                ],
+                "$slot_red_size": [
+                  16,
+                  16
+                ],
                 "$slot_item_texture": "textures/items/dye_powder_white",
                 "$has_slot_hover": false,
                 "$has_slot_count": false
@@ -376,8 +474,14 @@
             {
               "slot_2@uc.recipe_slot_overlay": {
                 "collection_index": 4,
-                "$slot_offset": [ -6, -5 ],
-                "$slot_red_size": [ 16, 16 ],
+                "$slot_offset": [
+                  -6,
+                  -5
+                ],
+                "$slot_red_size": [
+                  16,
+                  16
+                ],
                 "$slot_item_texture": "textures/blocks/oak_leaves",
                 "$has_slot_hover": false,
                 "$has_slot_count": false
@@ -387,7 +491,10 @@
               "fluid_out@uc.fluid_recipe_ingredient": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 121, 49 ],
+                "offset": [
+                  121,
+                  49
+                ],
                 "$recipe_icon": "textures/entity/fluids/fertilizer_org",
                 "$toggle_control_name": "fermenter_8_fluid_out",
                 "$toggle_name": "fermenter_8_fluid_out",
@@ -397,11 +504,13 @@
           ]
         }
       },
-
       {
         "fermenter_9_preview": {
           "type": "collection_panel",
-          "size": [ 162, 72 ],
+          "size": [
+            162,
+            72
+          ],
           "collection_name": "container_items",
           "$item_collection_name": "container_items",
           "bindings": [
@@ -417,8 +526,14 @@
             {
               "slot_1@uc.recipe_slot_overlay": {
                 "collection_index": 3,
-                "$slot_offset": [ -26, -5 ],
-                "$slot_red_size": [ 16, 16 ],
+                "$slot_offset": [
+                  -26,
+                  -5
+                ],
+                "$slot_red_size": [
+                  16,
+                  16
+                ],
                 "$slot_item_texture": "textures/items/dye_powder_white",
                 "$has_slot_hover": false,
                 "$has_slot_count": false
@@ -427,8 +542,14 @@
             {
               "slot_2@uc.recipe_slot_overlay": {
                 "collection_index": 4,
-                "$slot_offset": [ -6, -5 ],
-                "$slot_red_size": [ 16, 16 ],
+                "$slot_offset": [
+                  -6,
+                  -5
+                ],
+                "$slot_red_size": [
+                  16,
+                  16
+                ],
                 "$slot_item_texture": "textures/items/misc/waterball",
                 "$has_slot_hover": false,
                 "$has_slot_count": false
@@ -437,8 +558,14 @@
             {
               "slot_3@uc.recipe_slot_overlay": {
                 "collection_index": 5,
-                "$slot_offset": [ -26, 15 ],
-                "$slot_red_size": [ 16, 16 ],
+                "$slot_offset": [
+                  -26,
+                  15
+                ],
+                "$slot_red_size": [
+                  16,
+                  16
+                ],
                 "$slot_item_texture": "textures/items/misc/compost",
                 "$has_slot_hover": false,
                 "$has_slot_count": false
@@ -447,8 +574,14 @@
             {
               "slot_4@uc.recipe_slot_overlay": {
                 "collection_index": 6,
-                "$slot_offset": [ -6, 15 ],
-                "$slot_red_size": [ 16, 16 ],
+                "$slot_offset": [
+                  -6,
+                  15
+                ],
+                "$slot_red_size": [
+                  16,
+                  16
+                ],
                 "$slot_item_texture": "textures/blocks/sapling_oak",
                 "$has_slot_hover": false,
                 "$has_slot_count": false
@@ -458,7 +591,10 @@
               "fluid_out@uc.fluid_recipe_ingredient": {
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 121, 49 ],
+                "offset": [
+                  121,
+                  49
+                ],
                 "$recipe_icon": "textures/entity/fluids/bio_growth_solution",
                 "$toggle_control_name": "fermenter_9_fluid_out",
                 "$toggle_name": "fermenter_9_fluid_out",
@@ -468,22 +604,29 @@
           ]
         }
       }
-
     ]
   },
-
   "fermenter_recipes_buttons": {
     "type": "stack_panel",
     "anchor_from": "top_left",
     "anchor_to": "top_left",
-    "size": [ 126, "100%c" ],
-    "offset": [ 0, -1 ],
+    "size": [
+      126,
+      "100%c"
+    ],
+    "offset": [
+      0,
+      -1
+    ],
     "orientation": "vertical",
     "controls": [
       {
         "row_0": {
           "type": "panel",
-          "size": [ 126, 20 ],
+          "size": [
+            126,
+            20
+          ],
           "controls": [
             {
               "r0@uc.recipe_toggle": {
@@ -495,7 +638,10 @@
                 "$recipe_icon": "textures/entity/fluids/plant_oil",
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 0, 0 ]
+                "offset": [
+                  0,
+                  0
+                ]
               }
             },
             {
@@ -508,7 +654,10 @@
                 "$recipe_icon": "textures/entity/fluids/plant_oil",
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 21, 0 ]
+                "offset": [
+                  21,
+                  0
+                ]
               }
             },
             {
@@ -521,7 +670,10 @@
                 "$recipe_icon": "textures/entity/fluids/plant_oil",
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 42, 0 ]
+                "offset": [
+                  42,
+                  0
+                ]
               }
             },
             {
@@ -534,7 +686,10 @@
                 "$recipe_icon": "textures/entity/fluids/plant_oil",
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 63, 0 ]
+                "offset": [
+                  63,
+                  0
+                ]
               }
             },
             {
@@ -547,7 +702,10 @@
                 "$recipe_icon": "textures/entity/fluids/ethanol",
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 84, 0 ]
+                "offset": [
+                  84,
+                  0
+                ]
               }
             },
             {
@@ -560,7 +718,10 @@
                 "$recipe_icon": "textures/entity/lava_fluid",
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 105, 0 ]
+                "offset": [
+                  105,
+                  0
+                ]
               }
             }
           ]
@@ -569,7 +730,10 @@
       {
         "row_1": {
           "type": "panel",
-          "size": [ 126, 20 ],
+          "size": [
+            126,
+            20
+          ],
           "controls": [
             {
               "r6@uc.recipe_toggle": {
@@ -581,7 +745,10 @@
                 "$recipe_icon": "textures/entity/water_fluid",
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 0, 0 ]
+                "offset": [
+                  0,
+                  0
+                ]
               }
             },
             {
@@ -594,7 +761,10 @@
                 "$recipe_icon": "textures/entity/fluids/liquified_thorium",
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 21, 0 ]
+                "offset": [
+                  21,
+                  0
+                ]
               }
             },
             {
@@ -607,7 +777,10 @@
                 "$recipe_icon": "textures/entity/fluids/fertilizer_org",
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 42, 0 ]
+                "offset": [
+                  42,
+                  0
+                ]
               }
             },
             {
@@ -620,140 +793,13 @@
                 "$recipe_icon": "textures/entity/fluids/bio_growth_solution",
                 "anchor_from": "top_left",
                 "anchor_to": "top_left",
-                "offset": [ 63, 0 ]
+                "offset": [
+                  63,
+                  0
+                ]
               }
             }
           ]
-        }
-      }
-    ]
-  },
-
-  "fermenter_recipes_side_panel": {
-    "type": "collection_panel",
-    "anchor_from": "center",
-    "anchor_to": "center",
-    "size": [ 154, 166 ],
-    "offset": [ -91, 0 ],
-    "layer": 10,
-    "collection_name": "container_items",
-    "$item_collection_name": "container_items",
-    "bindings": [
-      {
-        "binding_type": "view",
-        "source_control_name": "recipes_toggle_button",
-        "source_property_name": "#toggle_state",
-        "target_property_name": "#visible",
-        "resolve_sibling_scope": false
-      }
-    ],
-    "controls": [
-      {
-        "panel_bg": {
-          "type": "image",
-          "texture": "textures/ui/background/background_panel",
-          "size": [ 140, 145 ],
-          "offset": [ 7, 10.5 ],
-          "layer": -5
-        }
-      },
-      {
-        "top_bg": {
-          "type": "image",
-          "texture": "textures/ui/background/dark_top_tab",
-          "anchor_from": "top_middle",
-          "anchor_to": "top_middle",
-          "size": [ 140, 24 ],
-          "offset": [ 7, 0 ],
-          "layer": -6
-        }
-      },
-      {
-        "title": {
-          "type": "label",
-          "text": "ui.utilitycraft:recipes_panel.name",
-          "anchor_from": "top_middle",
-          "anchor_to": "top_middle",
-          "offset": [ 7, 7 ],
-          "color": [ 0.9, 0.9, 0.9 ],
-          "layer": -3,
-          "font_scale_factor": 1
-        }
-      },
-      {
-        "recipes_grid_bg": {
-          "type": "image",
-          "texture": "textures/ui/recipe_grid_bg",
-          "anchor_from": "top_left",
-          "anchor_to": "top_left",
-          "size": [ 128, 134 ],
-          "offset": [ 20, 27 ],
-          "layer": -4
-        }
-      },
-      {
-        "recipes_grid_border": {
-          "type": "image",
-          "texture": "textures/ui/background_border",
-          "anchor_from": "top_left",
-          "anchor_to": "top_left",
-          "size": [ 128, 134 ],
-          "offset": [ 20, 27 ],
-          "layer": 4
-        }
-      },
-      {
-        "recipes_scroll@common.scrolling_panel": {
-          "anchor_from": "top_left",
-          "anchor_to": "top_left",
-          "size": [ 142, 130 ],
-          "offset": [ 13, -2 ],
-          "$show_background": false,
-          "layer": -2,
-          "$scroll_size": [ 4, "100% - 4px" ],
-          "$scrolling_pane_size": [ "100% + 6px", "100% + 3px" ],
-          "$scrolling_pane_offset": [ -2, 30 ],
-          "$scroll_view_port_size": [ "100% + 80px", "100% + 3px" ],
-          "$scroll_view_port_max_size": [ "100% + 80px", "100% + 3px" ],
-          "$scroll_view_port_offset": [ -44, 0 ],
-          "$scrolling_pane_size_touch": [ "100% + 6px", "100% + 3px" ],
-          "$scrolling_pane_offset_touch": [ 0, 30 ],
-          "$scroll_view_port_size_touch": [ "100% + 80px", "100% + 3px" ],
-          "$scroll_view_port_max_size_touch": [ "100% + 80px", "100% + 3px" ],
-          "$scroll_view_port_offset_touch": [ -46, 0 ],
-          "$scroll_size_touch": [ 4, "100% - 4px" ],
-          "$scroll_box_visible_touch": true,
-          "$use_touch_mode": false,
-          "$scrolling_content": "uc.fermenter_recipes_buttons",
-          "$scroll_track_image_control": "common.empty_image"
-        }
-      }
-    ]
-  },
-
-  "fermenter_recipes_connector": {
-    "type": "panel",
-    "anchor_from": "center",
-    "anchor_to": "center",
-    "size": [ 12, 160 ],
-    "offset": [ -14, 0 ],
-    "layer": -20,
-    "bindings": [
-      {
-        "binding_type": "view",
-        "source_control_name": "recipes_toggle_button",
-        "source_property_name": "#toggle_state",
-        "target_property_name": "#visible",
-        "resolve_sibling_scope": false
-      }
-    ],
-    "controls": [
-      {
-        "connector_bg": {
-          "type": "image",
-          "texture": "textures/ui/recipe_book_side_toggle_dark",
-          "size": [ 12, 160 ],
-          "layer": 0
         }
       }
     ]

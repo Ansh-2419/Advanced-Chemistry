@@ -199,9 +199,6 @@
         "utilitycraft_reactive_fluid_fluid": {
             "textures": "textures/entity/fluids/reactive_fluid"
         },
-        "utilitycraft_steam_fluid": {
-            "textures": "textures/entity/fluids/steam"
-        },
         "ind_energy_port": {
             "textures": "textures/blocks/caseing/ind_energy_port"
         },
